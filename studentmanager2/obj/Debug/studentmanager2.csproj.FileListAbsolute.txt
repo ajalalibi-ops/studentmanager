@@ -1,0 +1,9 @@
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\obj\Debug\studentmanager2.csprojResolveAssemblyReference.cache
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\obj\Debug\studentmanager2.csproj.CoreCompileInputs.cache
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\bin\Debug\studentmanager2.exe.config
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\bin\Debug\studentmanager2.exe
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\bin\Debug\studentmanager2.pdb
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\bin\Debug\System.Data.SQLite.dll
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\bin\Debug\System.Data.SQLite.xml
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\obj\Debug\studentmanager2.exe
+F:\CSharp-Crash-Course\studentmanager2\studentmanager2\obj\Debug\studentmanager2.pdb
